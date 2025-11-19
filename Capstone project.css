@@ -10,7 +10,6 @@ body {
   color: #fff;
 }
 
-
 .intro {
   text-align: center;
   padding: 30px 0;
@@ -53,7 +52,6 @@ body {
   font-weight: 600;
 }
 
-
 .hero {
   display: flex;
   justify-content: space-between;
@@ -78,7 +76,6 @@ body {
     text-align: center;
   }
 }
-
 
 .stocks {
   padding: 40px 40px;
@@ -124,7 +121,6 @@ body {
   color: #ff6b6b;
 }
 
-
 .login {
   padding: 60px 0;
   display: flex;
@@ -156,7 +152,6 @@ body {
   border-radius: 6px;
   font-weight: bold;
 }
-
 
 .social-links {
   margin-top: 10px;

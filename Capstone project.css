@@ -10,6 +10,7 @@ body {
   color: #fff;
 }
 
+
 .intro {
   text-align: center;
   padding: 30px 0;
@@ -34,10 +35,9 @@ body {
 }
 
 .menu a {
-  margin: 0 10px;
-  text-decoration: none;
+  margin: 0 15px;
   color: #ccc;
-  transition: 0.3s;
+  text-decoration: none;
 }
 .menu a:hover {
   color: #00e676;
@@ -49,15 +49,15 @@ body {
   border-radius: 6px;
   color: #000;
   text-decoration: none;
-  font-weight: 600;
+  font-weight: bold;
 }
+
 
 .hero {
   display: flex;
   justify-content: space-between;
-  padding: 50px 40px;
   align-items: center;
-  gap: 20px;
+  padding: 40px;
 }
 
 .hero-text span {
@@ -65,9 +65,8 @@ body {
 }
 
 .hero-img {
-  width: 320px;
+  width: 300px;
   border-radius: 10px;
-  max-width: 100%;
 }
 
 @media (max-width: 768px) {
@@ -77,126 +76,146 @@ body {
   }
 }
 
+
 .stocks {
-  padding: 40px 40px;
+  padding: 40px;
   background: #111;
 }
 
 .stocks-title {
-  margin-bottom: 20px;
-  font-family: "Audiowide";
   color: #00e676;
-}
-
-.ticker {
-  background: #0f0f0f;
-  padding: 10px;
-  margin-bottom: 20px;
-  border: 1px solid #00e676;
+  font-family: "Audiowide";
+  margin-bottom: 15px;
 }
 
 .stock-table {
   width: 100%;
   border-collapse: collapse;
-  background: #0c0c0c;
 }
 
 .stock-table th {
   background: #00e676;
   color: #000;
-  padding: 12px;
-  font-weight: bold;
+  padding: 10px;
 }
 
 .stock-table td {
-  padding: 12px;
+  padding: 10px;
   border-bottom: 1px solid #222;
 }
 
 .green {
   color: #00ff99;
 }
-
 .red {
   color: #ff6b6b;
 }
 
-.login {
-  padding: 60px 0;
-  display: flex;
-  justify-content: center;
-}
 
-.login-box {
+footer {
+  padding: 20px;
   background: #0f0f0f;
-  padding: 30px;
-  width: 350px;
-  border-radius: 10px;
-  border: 1px solid #00e676;
+  text-align: center;
+  margin-top: 40px;
+  border-top: 1px solid #00e676;
 }
 
-.login-box input {
-  width: 100%;
-  padding: 12px;
-  margin: 10px 0;
-  border: none;
-  border-radius: 6px;
-}
-
-.btn {
-  width: 100%;
-  padding: 12px;
-  background: #00e676;
-  color: #000;
-  border: none;
-  border-radius: 6px;
-  font-weight: bold;
-}
 
 .social-links {
-  margin-top: 10px;
   display: flex;
-  gap: 15px;
   justify-content: center;
+  gap: 15px;
+  margin-bottom: 15px;
 }
 
 .social-links a {
-  text-decoration: none;
+  background: #222;
   padding: 8px 15px;
   border-radius: 6px;
-  font-weight: 600;
   color: #fff;
-  transition: 0.25s ease-in-out;
-}
-
-.social-links .insta {
-  background: #ff4f9a;
-}
-
-.social-links .fb {
-  background: #3b5998;
-}
-
-.social-links .yt {
-  background: #ff0000;
+  font-weight: 600;
+  text-decoration: none;
+  
 }
 
 .social-links a:hover {
-  opacity: 0.75;
+  background: #00e676;
+  color: #000;
 }
 
-footer {
-  text-align: center;
-  padding: 20px 0;
-  background: #0f0f0f;
-  border-top: 1px solid #00e676;
-  margin-top: 40px;
+
+.terms a {
+  color: #00e676;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.terms a:hover {
+  color: yellow;
 }
 
 footer p {
-  margin: 0;
+  margin-top: 15px;
   font-size: 14px;
   color: #ccc;
+}
+.get-started-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #00e676;      
+  color: #000;              
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+   
+  
+}
+
+
+.get-started-btn:hover {
+  background: #1aff88;       
+}
+.foot1 {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.foot1 p {
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 18px;
+}
+
+.foot1 a {
+  text-decoration: none;
+}
+
+.foot1 button {
+  background: transparent;
+  border: 2px solid #00e676;
+  color: #00e676;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  margin: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  
+}
+
+.foot1 button:hover {
+  background: #00e676;
+  color: #000;
+  
+}
+
+.line-foot1 {
+  width: 70%;
+  height: 2px;
+  background: #00e676;
+  margin: 22px auto 0;
 }
 
 
